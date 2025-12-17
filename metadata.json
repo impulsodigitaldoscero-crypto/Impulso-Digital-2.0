@@ -1,0 +1,5 @@
+{
+  "name": "TuSalu",
+  "description": "Un compañero inteligente de salud y bienestar impulsado por Gemini AI. Realiza un seguimiento de los signos vitales, gestiona los medicamentos y consulta con un asistente de salud de IA.",
+  "requestFramePermissions": []
+}
